@@ -426,3 +426,5 @@ FodyWeavers.xsd
 build/
 data/data_CHESS_BOARD/*
 data/data_IMU_VIDEO/*
+
+3rd_party/*
